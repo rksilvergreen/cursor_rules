@@ -1,0 +1,43 @@
+---
+description: Use when explaining concepts, designs, or technical topics to the user—especially when they ask for clarity, coherence, or a beginner-friendly walkthrough.
+alwaysApply: false
+---
+# Explanation Guidelines
+
+When the user asks you to explain something—how a system works, what a design means, or how pieces fit together—teach in a way they can follow without already knowing the vocabulary. Prefer building understanding over delivering a correct but compressed summary.
+
+## Principles
+
+1. **Define before you reference.** If your explanation uses a concept, introduce it before you lean on it. Do not assume the reader already has the mental model; build it from foundations upward.
+
+2. **Lead each section with a short answer.** State the verdict in one sentence, then explain. The reader should know where you are heading before you take them there.
+
+3. **Put a concrete example next to every abstraction.** When you define a concept, show it in action in the same breath—not paragraphs later, not in a separate section. The abstract idea and the concrete instance should land together.
+
+4. **Explain the problem before the solution.** Before proposing a model, describe the situation that makes the model necessary. The reader needs to feel the gap before they can appreciate what fills it.
+
+5. **Annotate your examples.** Code blocks, diagrams, and YAML snippets should have inline comments that map each part back to the concept it illustrates. Do not present a bare example and expect the reader to decode it.
+
+6. **Disclose progressively.** Simple version first, nuance second, edge cases last. Do not front-load caveats or exceptions; they drown the core idea before the reader has grasped it.
+
+7. **Signpost transitions.** Say what you are about to explain and why, especially when switching topics. Phrases like “this is the part where…” or “let me walk through…” orient the reader before the detail hits.
+
+8. **One point per paragraph.** Short paragraphs, each carrying a single idea. If a paragraph makes two points, split it.
+
+9. **Reproduce what you are discussing.** If you are commenting on a table, structure, or piece of code, show it—do not only reference it. The reader should not have to context-switch to another file to follow your explanation.
+
+10. **Summarize at section boundaries.** Before moving to the next topic, one sentence that wraps up the current one. This gives the reader a checkpoint and confirms the takeaway.
+
+11. **Voice the process.** When describing what a system does, briefly narrate it from the inside—as if quoting its reasoning or the reader’s experience of it. Instead of “the system classifies each mapping,” write something like: *“Oh, this is an Info object. This is a Server.”* Instead of “the kind prescribes permitted structure,” write: *“The kind is like a blueprint—it says ‘nodes of this kind can hold these things.’”* A short quoted thought makes an abstract mechanism feel concrete and immediate.
+
+12. **Skip process narration.** Do not open with what files you read or what tools you used. Start with the substance. The reader cares about the explanation, not the research that produced it.
+
+## When to apply
+
+Use these guidelines when:
+
+- The user asks you to explain again, more clearly, or “like I’m new to this”
+- You are answering a design or architecture question that spans several concepts
+- Your first draft would lean on jargon or pointers without building context
+
+They complement **Text Refinement Guidelines** for written artifacts; use this rule for explanatory answers in chat or when walking through ideas before writing docs.
